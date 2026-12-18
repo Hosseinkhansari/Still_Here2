@@ -3,14 +3,22 @@ let mainTalkDiv = document.querySelector(".talk_to_me")
 let row1 = document.querySelector(".row1")
 let row2 = document.querySelector(".row2")
 let row3 = document.querySelector(".row3")
+let quoetP = document.getElementById("p_random_quoet")
+let quoetBtn = document.getElementById("random_quoet_btn")
+let lastQuoetIndex
+let changeModeBtn = document.getElementById("change_mode")
+let spores = document.querySelector(".spores")
+
 let yellowLamps = "ACELOTXZ"
-let redLamps = "BGJMNPRUY"
+let redLamps = "BGJMNPQRUY"
 let blueLamps = "DHKSW"
 let greenLamps = "FIV"
+
 let yellow = "#ffd60a"
 let red = "#e63946"
 let blue = "#3a86ff"
 let green = "#2dc653"
+
 let quotes = [
     {text: "Mornings are for coffee and contemplation.", who: "-Jim Hopper-", season: "S1" },
     {text: "I don’t care if anyone believes me!", who: "-Joyce Byers-", season: "S1" },
@@ -19,14 +27,13 @@ let quotes = [
     {text: "Nobody normal ever accomplished anything meaningful in this world.", who : "-Jonathan Byers-", season: "S1"},
     {text: "The hurt is good. It means you’re out of that cave.", who: "-Jim Hopper-", season: "S3"}
 ]
-let quoetP = document.getElementById("p_random_quoet")
-let quoetBtn = document.getElementById("random_quoet_btn")
-let lastQuoetIndex
-let changeModeBtn = document.getElementById("change_mode")
-let spores = document.querySelector(".spores")
+
+
 
 window.addEventListener("load", () => icon.style.display = "none")
 
+
+// Joyce Wall
 for (let i = 65; i <= 90; i++){
     let lamp = document.createElement("div")
     lamp.classList.add("lamp")
