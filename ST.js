@@ -644,6 +644,7 @@ repeatBtn.addEventListener("click", repeatBtnEvent)
 // clisePlayerBtn event
 playerCloseBtn.addEventListener("click", () => {
     player.style.display = "none"
+    reset()
     audio.pause()
 })
 
