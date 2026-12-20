@@ -12,6 +12,22 @@
     <title>STILL HERE</title>
 </head>
 <body>
+    <div class="menu_container">
+        <div class="main_menu">
+            <ul>
+                <li><a href="#talk_to_me">Talk To Me</a></li>
+                <li><a href="#quotes">Memorable Quotes</a></li>
+                <li><a href="#h2_random_quote">Random Quotes</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#sound">Sound Tracks</a></li>
+                <li><a href="#edits">Edits</a></li>
+            </ul>
+        </div>
+        <button class="menu_btn">=</button>
+    </div>
+
+
+
     <div class="spores"></div>
     <div class="loading_container" id="icon">
         <h3>LOADING...</h3>
@@ -20,16 +36,9 @@
     <div class="poster" id="top">
         <h1 class="poster_h1">STRANGER THINGS</h1>
         <h2 class="poster_h2">Some mysteries  never  let  you  go.</h2>
-        <ul>
-            <li><a href="#talk_to_me">Talk To Me</a></li>
-            <li><a href="#quoets">Memoreable Quoets</a></li>
-            <li><a href="#h2_random_quoet">Random Quoets</a></li>
-            <li><a href="#gallery">GALLERY</a></li>
-            <li><a href="#sound">Sound Tracks</a></li>
-            <li><a href="#edits">Edits</a></li>
-        </ul>
     </div>
 
+    <!-- Joyce Wall -->
     <h2 class="h2_talk_to_me" id="talk_to_me">Talk To Me</h2>
     <div class="talk_to_me">
         <div class="row1"></div>
@@ -37,60 +46,67 @@
         <div class="row3"></div>
     </div>
 
-    <h2 class="quoet" id="quoets"><b>Memorable Quoets:</b></h2>
+    <!-- Fixed Quotes -->
+    <h2 class="quote" id="quotes"><b>Memorable Quotes:</b></h2>
 
-    <div class="quoet_div">
-        <div class="quoet_box">
-            <b>"FRIENDS DON’T LIE"</b>
-            <br><br>
-            -ELEVEN-
-            <br>
-            S1
-        
-        </div>
-        <div class="quoet_box">
-            <b>"Nobody normal ever accomplished anything meaningful in this world."</b>
-            <br><br>
-            -Jonathan Byers-
-            <br>
-            S1
+    <div class="quote_div"></div>
 
-        </div>
-        <div class="quoet_box">
-            <b>"The hurt is good. It means you’re out of that cave."</b>
-            <br><br>
-            -Jim Hopper-
-            <br>
-            S3
-        </div>
-    </div>
-
-    <h2 id= "h2_random_quoet">Random Quoet:</h2>
-    <div class="random_quoet">
-        <p id="p_random_quoet"></p>
-        <button id="random_quoet_btn">Find Quoet</button>
+    <!-- Random Quoets -->
+    <h2 id= "h2_random_quote">Random Quote:</h2>
+    <div class="random_quote">
+        <div id="div_random_quote"></div>
+        <button id="random_quote_btn">Find Quote</button>
     </div>
 
 
+    <!-- Gallery -->
     <h2 class="img_h2" id="gallery">GALLERY:</h2>
-    <div class="gallery">
-        <img class="img1" src="images/STp1.jpg" alt="Stranger Things image">
-        <img class="img2" src="images/STp2.jpg" alt="Stranger Things image">
-        <img class="img3" src="images/STp3.jpg" alt="Stranger Things image">
+    <div class="gallery_container">
+        <div class="gallery"></div>
+
+        <div class="gallery_btn">
+            <button id="prev_img" class="nav_btn">
+                    <!-- <i data-lucide="chevron_left"></i> -->
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                    width="28" height="28" 
+                    viewBox="0 0 24 24"
+                    fill="none" 
+                    stroke="currentColor" 
+                    stroke-width="2"
+                    stroke-linecap="round" 
+                    stroke-linejoin="round">
+                    <path d="m15 18-6-6 6-6"/>
+                </svg>
+            </button>
+
+            <button id="next_img" class="nav_btn">
+                <!-- <i data-lucide="chevron_right"></i> -->
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                    width="28" height="28" 
+                    viewBox="0 0 24 24"
+                    fill="none" 
+                    stroke="currentColor" 
+                    stroke-width="2"
+                    stroke-linecap="round" 
+                    stroke-linejoin="round">
+                    <path d="m9 18 6-6-6-6"/>
+                </svg>
+            </button>
+        </div>
     </div>
 
+    <!-- Top Button -->
     <a class="top_button" href="#top">
         <button class = "top">Top</button>
     </a>
 
+    <!-- Music Player -->
     <h2 class="sound_h2" id="sound">Soundtracks:</h2>
     <div class="sound_div">
-        <div class="sound_box">
+        <!-- <div class="sound_box">
             <audio src="media/STm1.m4a" controls></audio>
             <br><br>
             Name: Running Up That Hill (A Deal With God) -Kate Bush-
-
-
         </div>
         <div class="sound_box">
             <audio src="media/STm3.m4a" controls></audio>
@@ -101,7 +117,7 @@
             <audio src="media/STm2.m4a" controls></audio>
             <br><br>
             Name: Where have you been (Tiktok Remix)
-        </div>
+        </div> -->
     </div>
 
     <h2 class="edits_h2" id="edits">Edits:</h2>
@@ -122,14 +138,99 @@
             </video>
         </div>
     </div>
-    <br><br><br><br>
-    <hr>
+
+    <!-- Footer -->
     <div class="footer_div">
         <h3 class="footer_h3">The End?<br>Some stories stay with us forever.<br></h3>
     </div>
-    <br><br>
+
+    <!-- Change Mode Button -->
     <button id="change_mode">UD</button>
 
-    <script src="STILL_HERE.js"></script>
+
+    <!-- For Full Screan Images -->
+    <div id="light_box" class="light_box">
+        <span id="close">&times;</span>
+        <img id="lightbox_img" src="" alt="">
+    </div>
+
+    <!-- Player control -->
+    <div class="player">
+
+        <div class="musicShow">
+            <img class="musicCover" src="images/cover15.jpg">
+            <div class="musicTexts">
+                <p class="q_text"></p>
+                <q class="q_who"></q>
+            </div>
+        </div>
+
+        <button class="player_close">&times;</button>
+        <audio class="audio"></audio>
+        <div class="musicInfo">
+            <p class="currentTime"></p>
+            <input class="input" type="range" value="0" min="0">
+            <p class="fullTime"></p>
+        </div>
+
+        <div class="musicBtns">
+
+            <button class="repeat">
+                <!-- <i data-lucide="repeat"></i> -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 2l4 4-4 4"/>
+                    <path d="M3 11V9a3 3 0 0 1 3-3h15"/>
+                    <path d="M7 22l-4-4 4-4"/>
+                    <path d="M21 13v2a3 3 0 0 1-3 3H3"/>
+                </svg>
+            </button>
+            <button class="pre_btn">
+                <!-- <i data-lucide="skip-back"></i> -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 5l-11 7 11 7z"/>
+                    <path d="M5 5v14"/>
+                </svg>
+            </button>
+            <button class="play_btn">
+                <!-- <i data-lucide="play"></i> -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 3.8a1 1 0 0 1 1.5-.86l13 7.7a1.6 1.6 0 0 1 0 2.72l-13 7.7a1 1 0 0 1-1.5-.86z"/>
+                </svg>
+            </button>
+            <button class="stop_btn">
+                <!-- <i data-lucide="pause"></i> -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <rect x="6" y="5" width="4" height="14" rx="1"/>
+                    <rect x="14" y="5" width="4" height="14" rx="1"/>
+                </svg>
+            </button>
+            <button class="next_btn">
+                <!-- <i data-lucide="skip-forward"></i> -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 5l11 7-11 7z"/>
+                    <path d="M19 5v14"/>
+                </svg>
+            </button>
+            <button class="shuffle">
+                <!-- <i data-lucide="shuffle"></i> -->
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 7 C8 7 9 17 14 17 H20"/>
+                    <path d="M17 14 L20 17 L17 20"/>
+                    <path d="M4 17 C8 17 9 7 14 7 H20"/>
+                    <path d="M17 4 L20 7 L17 10"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+
+    <!-- <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script> -->
+    <script src="ST.js"></script>
 </body>
 </html>
